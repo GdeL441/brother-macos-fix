@@ -1,0 +1,6 @@
+*.dmg
+*.pkg
+*.ppd
+*.ppd.gz
+build/
+.DS_Store
